@@ -1,6 +1,8 @@
 SCG comes with a Divinity: Original Sin 2 module, which allows it to detect DOS2 mods for backing up and creating git repositories (with junctions!).
 
-Current Features:
+# Current Features:
+
+### Managed Projects List
 
 * Once the DOS2 data path is set, new and existing mod projects can be added to the managed projects list.
 
@@ -15,3 +17,12 @@ Current Features:
 
 * Markdown can be converted and saved to Steam Workshop BBCode, Nexus Mods BBCode, and Larian Forums UBBCode, all at once:
 [![The readme Markdown Converter shortcut.](https://i.imgur.com/pgY4Axwl.png)](https://i.imgur.com/pgY4Axw.png)
+
+### Junctions
+When creating git repositories for mod projects, junctions are created for the various mod folders within the Data folder. The following folders are junctioned by default:
+* Editor/Mods/ModName_UUID
+* Mods/ModName_UUID
+* Projects/ModName
+* Public/ModName_UUID
+
+Junctions allow the mod to be source controlled by git, without physically moving the folders out of the data folder.
