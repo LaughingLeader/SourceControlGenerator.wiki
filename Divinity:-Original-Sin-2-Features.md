@@ -7,7 +7,7 @@ SCG comes with Divinity: Original Sin 2 Classic and Definitive Edition modules, 
 * Once the DOS2 data path is set, new and existing mod projects can be added to the managed projects list.
 
 * Managed mod projects display a variety of useful information:  
-[![The managed projects view.](https://i.imgur.com/17bOUwNl.jpg## )](https://i.imgur.com/17bOUwN.png)
+[![The managed projects view.](https://i.imgur.com/rinIQTcl.jpg## )](https://i.imgur.com/rinIQTc.png)
 
 * Each mod project entry contains a set of shortcuts for navigating to its various folders within the DOS2 data folder:  
 [![Mod folder shortcuts.](https://i.imgur.com/kjqxdzD.png)](https://i.imgur.com/kjqxdzD.png)
