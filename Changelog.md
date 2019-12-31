@@ -22,10 +22,27 @@ This requires more work since the type of root template / object dictates what's
 
 This will take additional work as well, since the format of the tsv may need to be more specific than Key/Content (something like File/Attribute/Value).
 
-### Misc
+### Misc Editor Tweaks
 
 * Huge performance gain by disabling TabControl virtualization. The "All" tab in particular now loads super fast after initial creation, when dealing with large amounts of data.
 * Fixed keybindings not working in some circumstances.
 * Select All / Deselect All now modifies its behavior when focused in a text box.
 * Added right click -> Generate New Handle to the handle textbox.
 * Added "Replace ResStr Handles" button to "Generate Handles". This is for replacing default unset handles created in lsf files.
+* Tweaked XML export entry sorting, based on exported extras like key/source.
+* Rows can now be sorted by column.
+* `ls::TranslatedStringRepository::s_HandleUnknown` handles are gray now, to distinguish handles that should be generated.
+
+## Text Generator
+
+* Fixed relative files not loading (pathing bug).
+* Fixed a crash when adding a new keyword.
+* Presets can now be renamed in the combobox.
+* Padding is now 0 for single digits / no padding, 1 for an extra zero (01), and so on.
+
+## Main Program
+
+* Added a "Release" button for packaging + zipping up projects. Appends the project's version to the zip file. Nexus releases just became a little bit easier.
+* Auto-updating is now a thing. You'll still need to download this version, if you used SCG previously.
+* Updated internal libraries.
+* Tweaked column sorting so it's more coherent (sorting by Modified Date initially sorts it by test first for instance).
