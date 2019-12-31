@@ -24,6 +24,7 @@ This will take additional work as well, since the format of the tsv may need to 
 
 ### Misc
 
+* Huge performance gain by disable TabControl virtualization. The All tab now loads super fast after initial creation for large amounts of data.
 * Fixed keybindings not working in some circumstances.
 * Select All / Deselect All now modifies its behavior when focused in a text box.
 * Added right click -> Generate New Handle to the handle textbox.
