@@ -1,5 +1,12 @@
 # 1.6.0.0
 
+## Text Generator
+
+* Fixed relative file paths not loading.
+* Fixed bug with deleting presets.
+
+# 1.6.0.0
+
 ## Localization Editor
 
 ### LSF Support
