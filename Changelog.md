@@ -5,6 +5,10 @@
 * Fixed relative file paths not loading.
 * Fixed bug with deleting presets.
 
+## Misc
+
+* Added a new menu item: Help => Check for Updates
+
 # 1.6.0.0
 
 ## Localization Editor
