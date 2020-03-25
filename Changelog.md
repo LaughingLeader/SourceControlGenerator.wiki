@@ -1,4 +1,4 @@
-# 1.7.2.0
+# 1.7.3.0
 
 * Fixed the log window not updating when it's open.
 * Fixed the update message box not displaying if an update is not found (when clicking Check for Updates).
