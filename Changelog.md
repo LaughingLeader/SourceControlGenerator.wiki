@@ -1,3 +1,13 @@
+# 1.7.4.0
+
+* Tweaked source control data loading to check for the project's UUID instead of project name.
+* Moved the various logo images to be built into the exe.
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+* Fixed error when opening markdown files for projects with special symbols in their name.
+* Newly created project folders now use the project folder value instead of the project name.
+
 # 1.7.3.0
 
 * Fixed the log window not updating when it's open.
