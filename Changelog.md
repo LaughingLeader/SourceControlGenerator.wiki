@@ -1,3 +1,7 @@
+# 1.7.4.1
+
+* Quick fix to ensure the project folder / git folder shortcuts open the correct folders.
+
 # 1.7.4.0
 
 * Tweaked source control data loading to check for the project's UUID instead of project name.
