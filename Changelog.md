@@ -1,3 +1,10 @@
+# 1.7.4.2
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+* Fix for projects failing to load if they have malformed meta.xml files (spaces in the node names).
+* Tweak to display escaped xml names/descriptions as their unescaped text.
+
 # 1.7.4.1
 
 * Quick fix to ensure the project folder / git folder shortcuts open the correct folders.
