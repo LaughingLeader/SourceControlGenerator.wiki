@@ -1,3 +1,16 @@
+# 1.7.4.4
+
+* Reverted project git generation to use the project's name instead of the folder name (so no more ProjectName_UUID).
+* The git generation license now defaults to "None".
+* Tweaked release zip naming (ModName_Version.zip)
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+### Localization Editor
+
+* Files with "Override" in the name will allow exporting base game handles to the xml format.
+* Hide Extras now defaults to being checked.
+
 # 1.7.4.2
 
 ## Divinity: Original Sin 2 - Definitive Edition Module
