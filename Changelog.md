@@ -1,3 +1,16 @@
+# 1.7.5.0
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+### Localization Editor
+
+* Fixed crashing when hitting undo after removing missing keys.
+* Export All now exports everything, regardless of tab/file selected (faster way to export everything to xml than having to go back to the all/all tabs).
+* The last file selected in the All group tab is now selected when switching tabs, instead of preserving the selected tab if moving to the All group tab.
+* Fixed the actions panel (Export buttons / Refresh etc) not working properly if missing entries are detected when first opening the localization editor.
+* Fixed refresh/reload not working in some situations.
+* Fixed being unable to delete keys that were restored from a reload.
+
 # 1.7.4.4
 
 * Reverted project git generation to use the project's name instead of the folder name (so no more ProjectName_UUID).
