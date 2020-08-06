@@ -18,7 +18,7 @@
 
 New buttons have been added, allowing you to save the exported XML text to the correct language file(s).
 
-* Added a Save and Save As button.
+* Added a Save and Save As button. These will save the xml text to the correct directories for the languages you have selected (if multiple languages are selected, Save As will save them to the folder you specify).
 * Added a language dropdown with checkboxes for every possible DOS2 language. You can select all to save all language xml files when you click save (this will let your new handle text work if the player is playing in a different language).
 
 # 1.7.5.0
