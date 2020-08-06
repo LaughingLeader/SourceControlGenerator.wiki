@@ -11,7 +11,7 @@
 * Fixed new files created with "Add New File" not apply the renamed file name to the output file.
 * Fixed newly added files not appearing in the "All" group tab.
 * When renaming, the textbox is now focused before everything is selected, making it easier to rename a file (no clicking needed).
-* Reworked tsv/csv import to allow whatever order of Key/Content/Handle is desired. The correct parameters should not be fetched regardless of the order, as long as the file is formatted correctly (don't use commas for regular text in csv).
+* Reworked tsv/csv import to allow whatever order of Key/Content/Handle is desired. The correct parameters should now be fetched regardless of the order, as long as the file is formatted correctly (don't use commas for regular text in csv).
 * Added an option for exporting everything to a single spreadsheet in the file menu. This is for creating a central spreadsheet with all your text, for possibly giving to translators.
 
 #### Export Window Changes
