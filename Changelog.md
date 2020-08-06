@@ -1,3 +1,26 @@
+# 1.7.6.0
+
+* Fixed an issue where loading projects would never finish if a managed project has a broken junction.
+* Updated libraries.
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+### Localization Editor
+
+* Fixed the link data created when importing tsv/csv files not saving.
+* Fixed new files created with "Add New File" not apply the renamed file name to the output file.
+* Fixed newly added files not appearing in the "All" group tab.
+* When renaming, the textbox is now focused before everything is selected, making it easier to rename a file (no clicking needed).
+* Reworked tsv/csv import to allow whatever order of Key/Content/Handle is desired. The correct parameters should not be fetched regardless of the order, as long as the file is formatted correctly (don't use commas for regular text in csv).
+* Added an option for exporting everything to a single spreadsheet in the file menu. This is for creating a central spreadsheet with all your text, for possibly giving to translators.
+
+#### Export Window Changes
+
+New buttons have been added, allowing you to save the exported XML text to the correct language file(s).
+
+* Added a Save and Save As button.
+* Added a language dropdown with checkboxes for every possible DOS2 language. You can select all to save all language xml files when you click save (this will let your new handle text work if the player is playing in a different language).
+
 # 1.7.5.0
 
 ## Divinity: Original Sin 2 - Definitive Edition Module
