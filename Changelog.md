@@ -1,5 +1,13 @@
 # 1.7.6.0
 
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+### Localization Editor
+
+* Quick fix for the Generate button not working in the export window.
+
+# 1.7.6.0
+
 * Fixed an issue where loading projects would never finish if a managed project has a broken junction.
 * Updated libraries.
 
