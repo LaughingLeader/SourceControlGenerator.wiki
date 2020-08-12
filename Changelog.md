@@ -1,3 +1,11 @@
+# 1.7.7.0
+
+## Divinity: Original Sin 2 - Definitive Edition Module
+
+### Localization Editor
+
+* Quick tweak to the Generate XML button in the export window, to make sure it works. Also added some output text when generating the XML text.
+
 # 1.7.6.0
 
 ## Divinity: Original Sin 2 - Definitive Edition Module
