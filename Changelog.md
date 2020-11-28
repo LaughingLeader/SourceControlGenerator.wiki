@@ -1,3 +1,22 @@
+# 1.7.8.0
+
+**This version now required an x64 system, since LSLib now requires it.**
+
+* Junctions are read-only by default now, to protect against git branch deletion.
+
+## Divinity: Original Sin 2 - Definitive Edition Module 
+
+* Updated LSLib to the latest version. x64 is now required.
+
+### Localization Editor 
+
+* Disabled the Custom tab for now (it was never fully implemented yet).
+* Added a new tab for Journal data.
+* Added some safeguards to ensure files save to their original format.
+* Wordwrap can now be enabled.
+* Tweaked "Hide Extras" to also hide entries whose keys/handles are uneditable (various journal nodes).
+* Various fixes for refreshing, including hiding the button/command if the file cannot be refreshed.
+
 # 1.7.7.0
 
 ## Divinity: Original Sin 2 - Definitive Edition Module
